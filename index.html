@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<!-- 2025-11-20 jeu. 15:46 -->
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>&lrm;</title>
+<meta name="author" content="Nicolae Cindea" />
+<meta name="generator" content="Org Mode" />
+<style>
+  #content { max-width: 60em; margin: auto; }
+  .title  { text-align: center;
+             margin-bottom: .2em; }
+  .subtitle { text-align: center;
+              font-size: medium;
+              font-weight: bold;
+              margin-top:0; }
+  .todo   { font-family: monospace; color: red; }
+  .done   { font-family: monospace; color: green; }
+  .priority { font-family: monospace; color: orange; }
+  .tag    { background-color: #eee; font-family: monospace;
+            padding: 2px; font-size: 80%; font-weight: normal; }
+  .timestamp { color: #bebebe; }
+  .timestamp-kwd { color: #5f9ea0; }
+  .org-right  { margin-left: auto; margin-right: 0px;  text-align: right; }
+  .org-left   { margin-left: 0px;  margin-right: auto; text-align: left; }
+  .org-center { margin-left: auto; margin-right: auto; text-align: center; }
+  .underline { text-decoration: underline; }
+  #postamble p, #preamble p { font-size: 90%; margin: .2em; }
+  p.verse { margin-left: 3%; }
+  pre {
+    border: 1px solid #e6e6e6;
+    border-radius: 3px;
+    background-color: #f2f2f2;
+    padding: 8pt;
+    font-family: monospace;
+    overflow: auto;
+    margin: 1.2em;
+  }
+  pre.src {
+    position: relative;
+    overflow: auto;
+  }
+  pre.src:before {
+    display: none;
+    position: absolute;
+    top: -8px;
+    right: 12px;
+    padding: 3px;
+    color: #555;
+    background-color: #f2f2f299;
+  }
+  pre.src:hover:before { display: inline; margin-top: 14px;}
+  /* Languages per Org manual */
+  pre.src-asymptote:before { content: 'Asymptote'; }
+  pre.src-awk:before { content: 'Awk'; }
+  pre.src-authinfo::before { content: 'Authinfo'; }
+  pre.src-C:before { content: 'C'; }
+  /* pre.src-C++ doesn't work in CSS */
+  pre.src-clojure:before { content: 'Clojure'; }
+  pre.src-css:before { content: 'CSS'; }
+  pre.src-D:before { content: 'D'; }
+  pre.src-ditaa:before { content: 'ditaa'; }
+  pre.src-dot:before { content: 'Graphviz'; }
+  pre.src-calc:before { content: 'Emacs Calc'; }
+  pre.src-emacs-lisp:before { content: 'Emacs Lisp'; }
+  pre.src-fortran:before { content: 'Fortran'; }
+  pre.src-gnuplot:before { content: 'gnuplot'; }
+  pre.src-haskell:before { content: 'Haskell'; }
+  pre.src-hledger:before { content: 'hledger'; }
+  pre.src-java:before { content: 'Java'; }
+  pre.src-js:before { content: 'Javascript'; }
+  pre.src-latex:before { content: 'LaTeX'; }
+  pre.src-ledger:before { content: 'Ledger'; }
+  pre.src-lisp:before { content: 'Lisp'; }
+  pre.src-lilypond:before { content: 'Lilypond'; }
+  pre.src-lua:before { content: 'Lua'; }
+  pre.src-matlab:before { content: 'MATLAB'; }
+  pre.src-mscgen:before { content: 'Mscgen'; }
+  pre.src-ocaml:before { content: 'Objective Caml'; }
+  pre.src-octave:before { content: 'Octave'; }
+  pre.src-org:before { content: 'Org mode'; }
+  pre.src-oz:before { content: 'OZ'; }
+  pre.src-plantuml:before { content: 'Plantuml'; }
+  pre.src-processing:before { content: 'Processing.js'; }
+  pre.src-python:before { content: 'Python'; }
+  pre.src-R:before { content: 'R'; }
+  pre.src-ruby:before { content: 'Ruby'; }
+  pre.src-sass:before { content: 'Sass'; }
+  pre.src-scheme:before { content: 'Scheme'; }
+  pre.src-screen:before { content: 'Gnu Screen'; }
+  pre.src-sed:before { content: 'Sed'; }
+  pre.src-sh:before { content: 'shell'; }
+  pre.src-sql:before { content: 'SQL'; }
+  pre.src-sqlite:before { content: 'SQLite'; }
+  /* additional languages in org.el's org-babel-load-languages alist */
+  pre.src-forth:before { content: 'Forth'; }
+  pre.src-io:before { content: 'IO'; }
+  pre.src-J:before { content: 'J'; }
+  pre.src-makefile:before { content: 'Makefile'; }
+  pre.src-maxima:before { content: 'Maxima'; }
+  pre.src-perl:before { content: 'Perl'; }
+  pre.src-picolisp:before { content: 'Pico Lisp'; }
+  pre.src-scala:before { content: 'Scala'; }
+  pre.src-shell:before { content: 'Shell Script'; }
+  pre.src-ebnf2ps:before { content: 'ebfn2ps'; }
+  /* additional language identifiers per "defun org-babel-execute"
+       in ob-*.el */
+  pre.src-cpp:before  { content: 'C++'; }
+  pre.src-abc:before  { content: 'ABC'; }
+  pre.src-coq:before  { content: 'Coq'; }
+  pre.src-groovy:before  { content: 'Groovy'; }
+  /* additional language identifiers from org-babel-shell-names in
+     ob-shell.el: ob-shell is the only babel language using a lambda to put
+     the execution function name together. */
+  pre.src-bash:before  { content: 'bash'; }
+  pre.src-csh:before  { content: 'csh'; }
+  pre.src-ash:before  { content: 'ash'; }
+  pre.src-dash:before  { content: 'dash'; }
+  pre.src-ksh:before  { content: 'ksh'; }
+  pre.src-mksh:before  { content: 'mksh'; }
+  pre.src-posh:before  { content: 'posh'; }
+  /* Additional Emacs modes also supported by the LaTeX listings package */
+  pre.src-ada:before { content: 'Ada'; }
+  pre.src-asm:before { content: 'Assembler'; }
+  pre.src-caml:before { content: 'Caml'; }
+  pre.src-delphi:before { content: 'Delphi'; }
+  pre.src-html:before { content: 'HTML'; }
+  pre.src-idl:before { content: 'IDL'; }
+  pre.src-mercury:before { content: 'Mercury'; }
+  pre.src-metapost:before { content: 'MetaPost'; }
+  pre.src-modula-2:before { content: 'Modula-2'; }
+  pre.src-pascal:before { content: 'Pascal'; }
+  pre.src-ps:before { content: 'PostScript'; }
+  pre.src-prolog:before { content: 'Prolog'; }
+  pre.src-simula:before { content: 'Simula'; }
+  pre.src-tcl:before { content: 'tcl'; }
+  pre.src-tex:before { content: 'TeX'; }
+  pre.src-plain-tex:before { content: 'Plain TeX'; }
+  pre.src-verilog:before { content: 'Verilog'; }
+  pre.src-vhdl:before { content: 'VHDL'; }
+  pre.src-xml:before { content: 'XML'; }
+  pre.src-nxml:before { content: 'XML'; }
+  /* add a generic configuration mode; LaTeX export needs an additional
+     (add-to-list 'org-latex-listings-langs '(conf " ")) in .emacs */
+  pre.src-conf:before { content: 'Configuration File'; }
+
+  table { border-collapse:collapse; }
+  caption.t-above { caption-side: top; }
+  caption.t-bottom { caption-side: bottom; }
+  td, th { vertical-align:top;  }
+  th.org-right  { text-align: center;  }
+  th.org-left   { text-align: center;   }
+  th.org-center { text-align: center; }
+  td.org-right  { text-align: right;  }
+  td.org-left   { text-align: left;   }
+  td.org-center { text-align: center; }
+  dt { font-weight: bold; }
+  .footpara { display: inline; }
+  .footdef  { margin-bottom: 1em; }
+  .figure { padding: 1em; }
+  .figure p { text-align: center; }
+  .equation-container {
+    display: table;
+    text-align: center;
+    width: 100%;
+  }
+  .equation {
+    vertical-align: middle;
+  }
+  .equation-label {
+    display: table-cell;
+    text-align: right;
+    vertical-align: middle;
+  }
+  .inlinetask {
+    padding: 10px;
+    border: 2px solid gray;
+    margin: 10px;
+    background: #ffffcc;
+  }
+  #org-div-home-and-up
+   { text-align: right; font-size: 70%; white-space: nowrap; }
+  textarea { overflow-x: auto; }
+  .linenr { font-size: smaller }
+  .code-highlighted { background-color: #ffff00; }
+  .org-info-js_info-navigation { border-style: none; }
+  #org-info-js_console-label
+    { font-size: 10px; font-weight: bold; white-space: nowrap; }
+  .org-info-js_search-highlight
+    { background-color: #ffff00; color: #000000; font-weight: bold; }
+  .org-svg { }
+</style>
+<script>
+  window.MathJax = {
+    tex: {
+      ams: {
+        multlineWidth: '85%'
+      },
+      tags: 'ams',
+      tagSide: 'right',
+      tagIndent: '.8em'
+    },
+    chtml: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    svg: {
+      scale: 1.0,
+      displayAlign: 'center',
+      displayIndent: '0em'
+    },
+    output: {
+      font: 'mathjax-modern',
+      displayOverflow: 'overflow'
+    }
+  };
+</script>
+
+<script
+  id="MathJax-script"
+  async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+</head>
+<body>
+<div id="content" class="content">
+<p>
+This document presents the file <a href="./eig-wave.py">eig-wave.py</a>. The main objective of this file is to plot Figure 1 in [1]. It also contains function useful to compute the matrix \(A^{d,n}_h\) using two different approaches. The first one assemble the matrix directly from the coefficient \(a^{d,n}_k\) and the second one computes \(A^{d, n}_h\) as a sum of powers of the matrix<br />
+\[ -A^{2, 2}_h = \frac{1}{h^2}\begin{pmatrix} 2 & - 1 & 0 & 0 & \dots & 0 \\
+-1 & 2 & -1 & \ddots & & \vdots \\
+0 & \ddots & \ddots& \ddots & \ddots& \vdots\\
+\vdots&  \ddots & \ddots & \ddots & \ddots & 0 \\
+\vdots & & \ddots & -1& 2& -1\\
+0 & \dots & & 0 & -1 & 2 
+\end{pmatrix} 
+\]<br />
+</p>
+
+
+<div class="org-src-container">
+<pre class="src src-python" id="org5d94108"><span style="color: #6700B9;">from</span> itertools <span style="color: #6700B9;">import</span> combinations
+<span style="color: #6700B9;">import</span> numpy <span style="color: #6700B9;">as</span> np
+<span style="color: #6700B9;">import</span> matplotlib.pyplot <span style="color: #6700B9;">as</span> plt
+<span style="color: #6700B9;">import</span> math
+</pre>
+</div>
+
+<p>
+The function <code>b</code> computes the coefficients for the high order finite difference approximations of even order derivatives. This function employs the equation (2.4) in Lemma 2.2 from [1] for the computation of the coefficients \(b^{d, n}_k\).<br />
+</p>
+
+<div class="org-src-container">
+<pre class="src src-python" id="orgd00c142"><span style="color: #6700B9;">def</span> <span style="color: #4E279A;">b</span>(d, n, k):
+    <span style="color: #BC670F; background-color: #FDFBF5;">'''
+    The function b(d, n, k) computes the coefficients
+    for the high order finite difference 
+    approximations of even order derivatives.
+    '''</span> 
+    <span style="color: #7B8C4D;">r</span> = (n - 2 ) // 2
+    <span style="color: #7B8C4D;">m</span> = (d + n - 2) // 2
+    <span style="color: #7B8C4D;">p_k</span> = [i**2 <span style="color: #6700B9;">for</span> i <span style="color: #6700B9;">in</span> <span style="color: #626FC9;">range</span>(1, m + 1) <span style="color: #6700B9;">if</span> i != k]
+    <span style="color: #6700B9;">if</span> r == 0:
+        <span style="color: #7B8C4D;">e_r</span> = 1
+    <span style="color: #6700B9;">else</span>:
+        <span style="color: #7B8C4D;">e_r</span> = <span style="color: #626FC9;">sum</span>(np.prod(comb) <span style="color: #6700B9;">for</span> comb <span style="color: #6700B9;">in</span> combinations(p_k, r))
+    <span style="color: #6700B9;">if</span> <span style="color: #626FC9;">abs</span>(k) &lt;= m <span style="color: #6700B9;">and</span> k != 0:
+        <span style="color: #7B8C4D;">coef</span> = (-1)**(d // 2 + k) * math.factorial(d) * e_r  / (
+            math.factorial(m - k) * math.factorial(m + k))
+        <span style="color: #6700B9;">return</span> coef
+    <span style="color: #6700B9;">else</span>:
+        <span style="color: #6700B9;">return</span> 0
+</pre>
+</div>
+
+<div class="org-src-container">
+<pre class="src src-python" id="org89b18e0"><span style="color: #6700B9;">def</span> <span style="color: #4E279A;">a</span>(d, n, k):
+    <span style="color: #BC670F; background-color: #FDFBF5;">'''
+    The function =a(d ,n, k)= simply returns the symmetric version
+    of the coefficient b(d, n, k)
+    '''</span>
+    <span style="color: #6700B9;">if</span> k != 0:
+        <span style="color: #6700B9;">return</span> b(d, n, <span style="color: #626FC9;">abs</span>(k))
+    <span style="color: #6700B9;">else</span>:
+        <span style="color: #7B8C4D;">S</span> = 0
+        <span style="color: #7B8C4D;">m</span> = (d + n - 2) // 2
+        <span style="color: #6700B9;">for</span> i <span style="color: #6700B9;">in</span> <span style="color: #626FC9;">range</span>(1, m + 1):
+            <span style="color: #7B8C4D;">S</span> += b(d, n, i)
+        <span style="color: #6700B9;">return</span> -2 * S
+</pre>
+</div>
+
+<p>
+The function <code>eig_laplacian</code> computes the eigenvalues \(\lambda_k\) of the matrix \(-A^{2,2}_h\) discretizing the one-dimensional Dirichlet Laplacian in \((0,1)\) on a uniform grid formed by \(N\) points. More exactly:<br />
+\[\lambda_k = \frac{4}{h^2} \sin^2 \left( \frac{k \pi h}{2} \right).\]<br />
+</p>
+<div class="org-src-container">
+<pre class="src src-python" id="org6d72d21"><span style="color: #6700B9;">def</span>  <span style="color: #4E279A;">eig_laplacian</span>(N):
+    <span style="color: #BC670F; background-color: #FDFBF5;">'''
+    Returns the eigenvalues of the 1d order 2 finite-differences
+    discretization of the 1d Laplacian with Dirichlet boundaries.
+    '''</span>
+    <span style="color: #7B8C4D;">h</span>= 1 / (N + 1) 
+    <span style="color: #7B8C4D;">k</span> =np.arange(1, N + 1)
+    <span style="color: #6700B9;">return</span> 4 / h**2 * np.sin(k * np.pi * h / 2)**2
+</pre>
+</div>
+
+<p>
+The function <code>A_matrix</code> constructs the matrix \(A^{d,n}_h\) following relation (3.6).<br />
+</p>
+
+<div class="org-src-container">
+<pre class="src src-python" id="org67bae35"><span style="color: #6700B9;">def</span> <span style="color: #4E279A;">A_matrix</span>(d, n, N):
+    <span style="color: #BC670F; background-color: #FDFBF5;">'''
+    Constructs the finite difference matrix $A^{d,n}_h$
+    for derivative order d and accuracy order n.
+    '''</span>
+
+    <span style="color: #7B8C4D;">h</span> = 1 / (N + 1)
+    <span style="color: #7B8C4D;">A</span> = np.zeros((N, N))
+
+    <span style="color: #6700B9;">for</span> i <span style="color: #6700B9;">in</span> <span style="color: #626FC9;">range</span>(1, N + 1):
+        <span style="color: #6700B9;">for</span> j <span style="color: #6700B9;">in</span> <span style="color: #626FC9;">range</span>(1, N + 1):
+            <span style="color: #7B8C4D;">A</span>[i - 1, j - 1]= (a(d, n, j - i)
+                              - a(d, n, -(i + j))
+                              - a(d, n, 2 * (N + 1) - (i + j)))
+    <span style="color: #7B8C4D;">A</span> = A / h**d
+    <span style="color: #6700B9;">return</span> A
+</pre>
+</div>
+
+<p>
+The function <code>A_sum</code> constructs the matrix \(A^{d,n}_h\) following Corollary 3.3:<br />
+\[
+    A^{d,n}_h = \sum_{j = 0}^{(n-2)/2} a^{d, 2(j+1)}_{\frac{d}{2}+j} h^{2j} (A^{2,2}_h)^{\frac{d}{2} + j}.
+  \]<br />
+</p>
+<div class="org-src-container">
+<pre class="src src-python" id="org9efc56c"><span style="color: #6700B9;">def</span> <span style="color: #4E279A;">A_sum</span>(d, n, N):
+    r<span style="color: #BC670F; background-color: #FDFBF5;">'''
+    A_sum constructs $A^{d,n}_h$ as a finite sum of powers of the standard Laplacian matrix $A^{2,2}_h$:
+    $A^{d,n}_h = \sum_{j=0}^{(n-2)/2} a_{d/2+j}^{d,2(j+1)}  h^{2j} (A^{2,2})^{d/2+j}_h$
+    '''</span>
+    <span style="color: #7B8C4D;">A_2_2</span> = A_matrix(2, 2, N)
+    <span style="color: #7B8C4D;">A</span> = np.zeros((N, N))
+    <span style="color: #7B8C4D;">h</span> = 1 / (N + 1)
+
+    <span style="color: #6700B9;">for</span> j <span style="color: #6700B9;">in</span> <span style="color: #626FC9;">range</span>(0, n // 2):
+        <span style="color: #7B8C4D;">coef</span> = a(d, 2 * (j + 1), d // 2 + j)
+        <span style="color: #7B8C4D;">A</span> += coef * h**(2 * j) * np.linalg.matrix_power(A_2_2, d // 2 + j)
+
+    <span style="color: #6700B9;">return</span> A
+</pre>
+</div>
+
+<p>
+The following <code>eig</code> function computes the eigenvalues of the finite-differences matrix<br />
+</p>
+<ul class="org-ul">
+<li>\(-A^{d,n}_h\) if \(d\) is not a multiple of 4<br /></li>
+<li>\(A^{d,n}_h\) if \(d\) is a multiple of 4<br /></li>
+</ul>
+<p>
+as follows:<br />
+\[
+\lambda_k^{(d,n)} = \sum_{j=0}^{(n-2)/2} (-1)^j  a_{d/2+j}^{d,2(j+1)} a_i^{d,2(j+1)} h^{2j} (\lambda_k^{(2)})^{d/2+j},
+\]<br />
+where \(\lambda_k\) are the eigenvalues of the matrix \(-A^{2,2}_h\).<br />
+</p>
+<div class="org-src-container">
+<pre class="src src-python" id="org1b85312"><span style="color: #6700B9;">def</span> <span style="color: #4E279A;">eig</span>(d, n, N):
+  r<span style="color: #BC670F; background-color: #FDFBF5;">'''
+  Computes the eigenvalues of the finite difference operator
+  -A^{d,n}_h (for d = 2m with odd m)
+  or of the operator $A^{d, n}_h$ (for d = 2m with even m)
+  as follows
+
+   \lambda_k^{(d,n)} = \sum_{j=0}^{(n-2)/2} (-1)^j  a_{d/2+j}^{d,2(j+1)}
+  a_i^{d,2(j+1)} h^{2j} (\lambda_k^{(2)})^{d/2+j}
+
+  where \lambda_k are the eigevalues of $-A^{2,2}_h$
+  '''</span>
+
+  <span style="color: #7B8C4D;">h</span> = 1 / (N + 1)
+  <span style="color: #7B8C4D;">lambda_2</span> = eig_laplacian(N)
+  <span style="color: #7B8C4D;">eigv</span> = np.zeros(N)
+
+  <span style="color: #6700B9;">for</span> j <span style="color: #6700B9;">in</span> <span style="color: #626FC9;">range</span>(0, n // 2):
+      <span style="color: #7B8C4D;">coef</span> = a(d, 2 * (j + 1), d // 2 + j)
+      <span style="color: #7B8C4D;">eigv</span> += (-1)**j * coef * h**(2 * j) * lambda_2**(d // 2 + j)
+
+  <span style="color: #6700B9;">return</span> eigv
+</pre>
+</div>
+
+
+<p>
+The following code produce the Figure 1 in [1]. Changing <code>d</code> to \(d=4\) and updating the form of the exact eigenvalues \(\mu_k\), we obtain Figure 2.<br />
+</p>
+<div class="org-src-container">
+<pre class="src src-python" id="org2de5655"><span style="color: #7B8C4D;">d</span> = 2   <span style="color: #7F7F7F;"># </span><span style="color: #7F7F7F;">derivative order
+</span><span style="color: #7B8C4D;">n</span> = 10  <span style="color: #7F7F7F;"># </span><span style="color: #7F7F7F;">scheme order
+</span><span style="color: #7B8C4D;">N</span> = 10  <span style="color: #7F7F7F;"># </span><span style="color: #7F7F7F;">number of grid points
+</span>
+r<span style="color: #BC670F; background-color: #FDFBF5;">'''
+Plotting eigenvalue distributions and comparing them with the asymptotic relation:
+      \lambda_k  ~  (\pi*k)**d
+
+This produce the Figure 1 in [1].
+'''</span>
+
+<span style="color: #7B8C4D;">lambda_2</span> = eig_laplacian(N)
+<span style="color: #7B8C4D;">k</span> = np.arange(1, N + 1)
+
+plt.figure(figsize = (8, 6)) 
+plt.loglog(k, np.pi**2 * k**2,
+           color = <span style="color: #BC670F; background-color: #FDFBF5;">'darkblue'</span>,
+           marker = <span style="color: #BC670F; background-color: #FDFBF5;">'&gt;'</span>,
+           linestyle = <span style="color: #BC670F; background-color: #FDFBF5;">'-'</span>,
+           label=r<span style="color: #BC670F; background-color: #FDFBF5;">'$\pi^2 k^2$'</span>)
+
+plt.loglog(k, eig(d, 2, N),
+           color = <span style="color: #BC670F; background-color: #FDFBF5;">'lightseagreen'</span>,
+           marker =<span style="color: #BC670F; background-color: #FDFBF5;">'*'</span>,
+           linestyle = <span style="color: #BC670F; background-color: #FDFBF5;">'--'</span>,
+           label = r<span style="color: #BC670F; background-color: #FDFBF5;">'$\lambda_{k}^2$'</span>)
+
+plt.loglog(k, eig(d, 4, N),
+           color = <span style="color: #BC670F; background-color: #FDFBF5;">'red'</span>,
+           marker = <span style="color: #BC670F; background-color: #FDFBF5;">'d'</span>,
+           linestyle = <span style="color: #BC670F; background-color: #FDFBF5;">'--'</span>,
+           label = r<span style="color: #BC670F; background-color: #FDFBF5;">'$\lambda_{k}^4$'</span>)
+
+plt.loglog(k, eig(d, 6, N),
+           color = <span style="color: #BC670F; background-color: #FDFBF5;">'green'</span>,
+           marker =<span style="color: #BC670F; background-color: #FDFBF5;">'s'</span>,
+           linestyle = <span style="color: #BC670F; background-color: #FDFBF5;">'--'</span>,
+           label = r<span style="color: #BC670F; background-color: #FDFBF5;">'$\lambda_{k}^6$'</span>)
+
+plt.loglog(k, eig(d, 8, N),
+           color = <span style="color: #BC670F; background-color: #FDFBF5;">'magenta'</span>,
+           marker = <span style="color: #BC670F; background-color: #FDFBF5;">'o'</span>,
+           linestyle =<span style="color: #BC670F; background-color: #FDFBF5;">'--'</span>,
+           label = r<span style="color: #BC670F; background-color: #FDFBF5;">'$\lambda_{k}^8$'</span>)
+
+plt.xlabel(f<span style="color: #BC670F; background-color: #FDFBF5;">'$k$'</span>)
+plt.ylabel(f<span style="color: #BC670F; background-color: #FDFBF5;">'Eigenvalues'</span>, fontsize = 14)
+plt.legend()
+plt.title(r<span style="color: #BC670F; background-color: #FDFBF5;">'$\lambda^n_k$'</span>)
+<span style="color: #7F7F7F;">#</span><span style="color: #7F7F7F;">plt.show()
+</span><span style="color: #BC670F; background-color: #FDFBF5;">'lambda-nk.png'</span>
+</pre>
+</div>
+
+
+<div id="orgd5526a4" class="figure">
+<p><img src="lambda-nk.png" alt="lambda-nk.png" /><br />
+</p>
+</div>
+</div>
+<div id="postamble" class="status">
+<p class="author">Author: Nicolae Cindea</p>
+<p class="date">Created: 2025-11-20 jeu. 15:46</p>
+<p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
+</div>
+</body>
+</html>
